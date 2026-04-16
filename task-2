@@ -1,0 +1,13 @@
+from selenium.webdriver import Chrome, ChromeOptions
+from time import sleep
+
+opts = ChromeOptions()
+opts.add_experimental_option("detach",True)
+
+ab = int(input("Enter X position: "))
+ca = int(input("Enter Y position: "))
+
+
+driver = Chrome(opts)
+driver.set_window_position(ab,ca)
+driver.get("https://www.zepto.com")

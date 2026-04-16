@@ -1,0 +1,58 @@
+from selenium.webdriver import Chrome, ChromeOptions
+from time import sleep
+
+opts = ChromeOptions()
+opts.add_experimental_option("detach",True)
+
+
+
+# id:
+
+driver=Chrome(opts)
+'''driver.get("https://www.amazon.in/")
+driver.maximize_window()
+sleep(5)'''
+
+
+
+# way1:
+'''
+search_tf=driver.find_element("id","twotabsearchtextbox")
+search_tf.send_keys("electronic gadgets")
+sleep(3)
+search_btn=driver.find_element("id","nav-search-submit-button")
+search_btn.click()
+'''
+
+
+#way2:
+
+'''driver.find_element("id","twotabsearchtextbox").send_keys("electroinc gadgets")
+sleep(3)
+driver.find_element("id","nav-search-submit-button").click()
+'''
+
+
+
+
+#2.name:
+'''driver.get("https://demoapps.qspiders.com/ui?scenario=1")
+sleep(4)
+driver.find_element("name","name").send_keys("Jayachandra")
+sleep(4)
+driver.find_element("name","email").send_keys("chandra@mail.com")
+driver.find_element("name","password").send_keys("143143")
+sleep(4)
+'''
+
+
+
+
+# 3. class selector:
+driver.get("https://testautomationpractice.blogspot.com/")
+sleep(3)
+driver.find_element("class name","form-control").send_keys("Jayachandra")
+sleep(5)
+
+driver.find_element("class name","form-control").send_keys("chandra@gmail.com")
+sleep(5)

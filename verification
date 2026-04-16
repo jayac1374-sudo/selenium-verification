@@ -1,0 +1,42 @@
+# verification properties
+
+#1. title
+from selenium.webdriver import Chrome, ChromeOptions
+from time import sleep
+
+opts = ChromeOptions()
+opts.add_experimental_option("detach",True)
+
+
+driver=Chrome(opts)
+driver.get("https://www.cricbuzz.com/")
+driver.maximize_window()
+sleep(3)
+title=driver.title
+print("Title:",title)
+driver.close()
+
+
+#current_url
+
+
+driver=Chrome(opts)
+driver.get("https://www.cricbuzz.com/")
+driver.maximize_window()
+sleep(3)
+url=driver.current_url
+print("Url:",url)
+driver.close()
+
+
+
+# 3.page_source:
+
+
+driver=Chrome(opts)
+driver.get("https://www.cricbuzz.com/")
+driver.maximize_window()
+sleep(3)
+source=driver.page_source
+print("source:",source)
+driver.close()

@@ -1,0 +1,15 @@
+from selenium.webdriver import Chrome, ChromeOptions
+from time import sleep
+
+opts = ChromeOptions()
+opts.add_experimental_option("detach",True)
+driver = Chrome(opts)
+driver.get("https://www.jiohotstar.com/")
+size=driver.get_window_size()
+print("Size:",size)
+position=driver.get_window_position()
+print("Position:",position)
+size_position=driver.get_window_rect()
+print("size_position:",size_position)
+driver.close()
+ 

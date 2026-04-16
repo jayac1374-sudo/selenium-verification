@@ -1,0 +1,11 @@
+from selenium.webdriver import Chrome, ChromeOptions
+from time import sleep
+
+opts = ChromeOptions()
+opts.add_experimental_option("detach",True)
+driver = Chrome(opts)
+driver.get("https://www.jio.com/")
+
+
+
+
